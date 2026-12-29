@@ -4,7 +4,7 @@
 
 Final-year Computer Science student in Indore. I build, test and deploy full-stack web apps with AI coding agents, mostly around Python backends. The questions I enjoy: how does the data move, what happens when the connection drops, and who is allowed to do what?
 
-**Open to paid backend and full-stack internships (Indore or remote). Available now.**
+**Open to paid backend and full-stack internships/jobs (onsite or remote). Available now.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rajajainds-0A66C2?style=flat-square)](https://www.linkedin.com/in/rajajainds)
 [![Email](https://img.shields.io/badge/Email-rajajainds%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rajajainds@gmail.com)
