@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { email, layers, projects, skills, social, tools, web3formsKey } from "./data";
+import { email, layers, projects, skills, social, techRows, web3formsKey } from "./data";
 import { previews } from "./Previews";
 
 const out = { target: "_blank", rel: "noopener noreferrer" };
@@ -122,7 +122,16 @@ export default function App() {
         <h2>What I work with</h2>
         <div className="path"><div className="wire"><b /></div>{layers.map(([t, d]) => <div className="node" key={t}><h4>{t}</h4><span className="mu">{d}</span></div>)}</div>
         <div className="g">{skills.map(([t, d, u]) => <div className="card" key={t} style={{ gridColumn: "span 4" }}><h4>{t}</h4><p className="mu">{d}</p><span className="tag" style={{ marginTop: "auto", alignSelf: "flex-start" }}>{u}</span></div>)}</div>
-        <div style={{ overflow: "hidden", whiteSpace: "nowrap", marginTop: 24 }}><div style={{ display: "inline-block", animation: "slide 30s linear infinite" }}>{[...tools, ...tools, ...tools, ...tools].map((t, i) => <span key={i} className="tag" style={{ marginRight: 12 }}>{t}</span>)}</div></div>
+        {techRows.map(([label, items], row) => (
+          <div key={label} style={{ marginTop: 28 }}>
+            <p className="live mu">{label}</p>
+            <div className={row === 1 ? "mq rev" : "mq"}>
+              <div style={{ animationDuration: `${items.length * 6}s` }}>
+                {[0, 1, 2, 3].map((copy) => items.map((t) => <span key={copy + t} className="tag" aria-hidden={copy > 0}>{t}</span>))}
+              </div>
+            </div>
+          </div>
+        ))}
       </section>
       <section id="contact" className="reveal">
         <h2>Let’s talk.</h2>

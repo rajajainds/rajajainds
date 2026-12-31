@@ -27,3 +27,7 @@ html{scroll-behavior:smooth}body{background:#0A0A0A;color:#F4F4F2;font:17px/1.6 
 .spot{position:fixed;inset:0;pointer-events:none;background:radial-gradient(420px at var(--x,50%) var(--y,0px),#6E8BFF14,transparent)}
 button.tag{color:inherit;cursor:pointer}.on{background:#6E8BFF;color:#0A0A0A}.btn{cursor:pointer}
 dialog{width:min(420px,90vw);padding:14px;background:#1C1C1F;color:#F4F4F2;border:1px solid #6E8BFF;border-radius:20px}dialog::backdrop{background:#000a;backdrop-filter:blur(6px)}dialog a,dialog button{display:block;width:100%;text-align:left;padding:10px;background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+.mq{overflow:hidden;padding:8px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq>div{display:flex;width:max-content;animation:slide linear infinite}.mq.rev>div{animation-direction:reverse}.mq:hover>div{animation-play-state:paused}
+.mq .tag{flex:none;margin-right:12px;padding:10px 20px;font-size:15px}.mq .tag:hover{border-color:#6E8BFF;color:#6E8BFF}
+@media(prefers-reduced-motion:reduce){.mq>div{flex-wrap:wrap;width:auto;gap:10px 0}.mq [aria-hidden=true]{display:none}}

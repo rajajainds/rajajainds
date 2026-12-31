@@ -26,4 +26,8 @@ export const skills = [
   ["Sign-in and security", "Google Sign-In, argon2id, rotating tokens and rate limits.", "Led by Web Chat"],
   ["Ship and test", "Docker, Nginx, AWS EC2, GitHub Actions, pytest and Vitest.", "All three projects"],
 ];
-export const tools = ["Python", "TypeScript", "JavaScript", "SQL", "C/C++", "Node.js", "REST APIs", "JWT", "HTML", "CSS", "Git"];
+export const techRows: [string, string[]][] = [
+  ["Backend and data", ["Python", "FastAPI", "Node.js", "Fastify", "SQLAlchemy", "Pydantic", "Alembic", "PostgreSQL", "MongoDB", "SQL", "REST APIs", "WebSocket", "JWT", "C/C++"]],
+  ["Tools and deployment", ["AWS EC2", "Docker Compose", "Nginx", "Vercel", "Render", "Neon", "Git", "GitHub", "GitHub Actions", "VS Code", "pytest", "Vitest"]],
+  ["Frontend", ["JavaScript", "TypeScript", "React", "Next.js", "Vite", "Tailwind CSS", "HTML", "CSS"]],
+];
